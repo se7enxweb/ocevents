@@ -50,4 +50,4 @@ Edit the file `extension/ezfind/java/solr/conf/schema.xml` or wherever your solr
   
   `<dynamicField name="*____dp" type="date_point" indexed="true" stored="true" multiValued="true"/>`
 
-
+**Official status:** Officially Approved for Exponential 6.
