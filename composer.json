@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocevents-ls",
-    "description": "OpenContent Events: eZPublish Legacy extension for manage recurring events",
+    "name": "se7enxweb/ocevents",
+    "description": "Manages recurring events in Exponential.",
     "type": "exponential-extension",
     "authors": [        
         {

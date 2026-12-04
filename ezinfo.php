@@ -11,7 +11,7 @@ class oceventsInfo
     public static function info()
     {
         return array( 'Name' => "ocevents",
-                      'Version' => "1.2.9",
+                      'Version' => "1.2.10",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",
